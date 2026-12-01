@@ -1,0 +1,131 @@
+{
+  "token": "MTU0MjkxMDk2OTU2OTc0NzA1NQ.GtN8Mo.D04Q8atoBWrJW8vzAsPz-zdUm4-fugxlfjYekU",
+  "target_guild_id": 0,
+  "default_role_id": 1574011027551428678,
+  "default_role_name": "marabunta",
+  "give_default_if_no_family": true,
+  "remove_default_if_has_family": true,
+  "auto_sync_on_join": true,
+  "auto_sync_on_source_role_update": true,
+  "remove_roles_if_lost": false,
+  "log_level": "INFO",
+  "families": [
+    {
+      "family_name": "Faraday",
+      "source_guild_id": 0,
+      "target_role_id": 1574073995639132322,
+      "target_role_name": "Faraday",
+      "roles": [
+        {
+          "name": "test",
+          "id": 78474848489
+        },
+        {
+          "name": "junior",
+          "id": 1117383882443075666
+        },
+        {
+          "name": "faraday",
+          "id": 12412412451
+        }
+      ]
+    },
+    {
+      "family_name": "Savage",
+      "source_guild_id": 0,
+      "target_role_id": 1574023054265163808,
+      "target_role_name": "Savage",
+      "roles": [
+        {
+          "name": "Savage",
+          "id": 1574023054265163808
+        }
+      ]
+    },
+    {
+      "family_name": "Forbes",
+      "source_guild_id": 0,
+      "target_role_id": 1574073995639132322,
+      "target_role_name": "Forbes",
+      "roles": [
+        {
+          "name": "Forbes",
+          "id": 0
+        }
+      ]
+    },
+    {
+      "family_name": "Black",
+      "source_guild_id": 0,
+      "target_role_id": 1576968796692943000,
+      "target_role_name": "Black",
+      "roles": [
+        {
+          "name": "Black",
+          "id": 1576968796692943000
+        }
+      ]
+    },
+    {
+      "family_name": "Legacy",
+      "source_guild_id": 0,
+      "target_role_id": 1576741961262436532,
+      "target_role_name": "Legacy",
+      "roles": [
+        {
+          "name": "Legacy",
+          "id": 1577021167665942608
+        }
+      ]
+    },
+    {
+      "family_name": "Блаумы",
+      "source_guild_id": 0,
+      "target_role_id": 0,
+      "target_role_name": "Блаумы",
+      "roles": [
+        {
+          "name": "пример_роли_1",
+          "id": 0
+        }
+      ]
+    },
+    {
+      "family_name": "Анрайты",
+      "source_guild_id": 0,
+      "target_role_id": 0,
+      "target_role_name": "Анрайты",
+      "roles": [
+        {
+          "name": "пример_роли_1",
+          "id": 0
+        }
+      ]
+    },
+    {
+      "family_name": "Новая_Семья_1",
+      "source_guild_id": 0,
+      "target_role_id": 0,
+      "target_role_name": "Новая_Семья_1",
+      "roles": [
+        {
+          "name": "пример_роли_1",
+          "id": 0
+        }
+      ]
+    },
+    {
+      "family_name": "Новая_Семья_2",
+      "source_guild_id": 0,
+      "target_role_id": 0,
+      "target_role_name": "Новая_Семья_2",
+      "roles": [
+        {
+          "name": "пример_роли_1",
+          "id": 0
+        }
+      ]
+    }
+  ],
+  "mappings": []
+}
